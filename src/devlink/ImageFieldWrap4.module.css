@@ -1,0 +1,24 @@
+.image-field-wrap {
+  display: none;
+}
+
+.image-upload-validation {
+  display: none;
+  margin-top: 3px;
+  margin-right: 0.5rem;
+  justify-content: flex-end;
+  align-items: center;
+
+  color: var(--base-color-brand--blue);
+
+  vertical-align: top;
+}
+
+.icon-embed-xsmall {
+  display: flex;
+  width: 1.5rem;
+  height: 1.5rem;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}

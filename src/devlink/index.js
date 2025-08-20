@@ -1,0 +1,54 @@
+"use client";
+
+console.warn(
+  "⚠️ Avoid importing components from 'index.js' for better performance. This practice is deprecated and may be removed in the future."
+);
+
+export * as _Builtin from "./_Builtin";
+export * from "./devlinkContext";
+export * from "./interactions";
+export * from "./utils";
+export * from "./devlink";
+export * from "./AddContactsPopup";
+export * from "./ButtonMain";
+export * from "./CustomField";
+export * from "./CustomTextAreaField";
+export * from "./DevLinkProvider";
+export * from "./FeatureItem";
+export * from "./GlobalStyles";
+export * from "./GlobalStylesHome";
+export * from "./GoogleContacts";
+export * from "./Gtm";
+export * from "./HomepageHeroSlide";
+export * from "./IcloudContacts";
+export * from "./ImageField";
+export * from "./ImageFieldIcon";
+export * from "./ImageFieldWrap";
+export * from "./ImageFieldWrap2";
+export * from "./ImageFieldWrap3";
+export * from "./ImageFieldWrap4";
+export * from "./ImageUploadValidation";
+export * from "./LoginNav";
+export * from "./LogoutBtn";
+export * from "./Navbar";
+export * from "./NewFieldComponent";
+export * from "./PaymentFlow1";
+export * from "./PaymentFlow2";
+export * from "./PopupDeleteChanges";
+export * from "./PopupGeneralQuestions";
+export * from "./PopupPayment";
+export * from "./TabImage1";
+export * from "./TabImage2";
+export * from "./TabImage3";
+export * from "./TabImage4";
+export * from "./TabLinkDescription1";
+export * from "./TabLinkDescription2";
+export * from "./TabLinkDescription3";
+export * from "./TabLinkDescription4";
+export * from "./TabLinkHeader1";
+export * from "./TabLinkHeader2";
+export * from "./TabLinkHeader3";
+export * from "./TabLinkHeader4";
+export * from "./UploadContacts";
+export * from "./WeddjiFooter";
+export * from "./WeddjiNavbar";

@@ -1,0 +1,19 @@
+.feature-image {
+  width: 100%;
+  max-width: 24rem;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+@media screen and (max-width: 991px) {
+  .feature-image {
+    margin-bottom: -9%;
+  }
+}
+
+@media screen and (max-width: 479px) {
+  .feature-image {
+    margin-bottom: -16%;
+    padding-top: 3%;
+  }
+}

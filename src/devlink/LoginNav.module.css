@@ -1,0 +1,29 @@
+.login3_navbar {
+  position: absolute;
+  left: 0%;
+  top: 0%;
+  right: 0%;
+  bottom: auto;
+
+  display: flex;
+  width: 100%;
+  height: 4.5rem;
+  justify-content: center;
+  align-items: center;
+}
+
+@media screen and (max-width: 767px) {
+  .login3_navbar {
+    height: 4rem;
+  }
+}
+
+.login3_logo-link {
+  width: 6.25rem;
+  margin-left: auto;
+}
+
+.image-full {
+  width: 100%;
+  height: 100%;
+}
