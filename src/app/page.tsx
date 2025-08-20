@@ -28,15 +28,7 @@ export default function Home() {
             boxShadow: "0 8px 32px rgba(0, 0, 0, 0.1)",
           }}
         >
-          <h1
-            className="margin-bottom-24px"
-            style={{
-              fontSize: "3rem",
-              fontWeight: 700,
-              color: "#2d3748",
-              marginBottom: "1rem",
-            }}
-          >
+          <h1>
             🪑 Seating App
           </h1>
           <Block 
@@ -51,7 +43,7 @@ export default function Home() {
             Welcome to your Webflow Cloud seating application! 
             This is a basic Next.js app ready for deployment.
           </Block>
-          <div style={{ marginTop: "12px" }}>
+          <div>
             <Link
               button={true}
               options={{

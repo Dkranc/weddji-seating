@@ -1,6 +1,7 @@
 {
   "cloud": {
-    "framework": "nextjs"
+    "framework": "nextjs",
+    "project_id": "1a74f206-374d-45a2-ba5d-7c62dd727c2a"
   },
   "devlink": {
     "rootDir": "./src/devlink",
