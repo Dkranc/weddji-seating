@@ -11,6 +11,7 @@ export default function Home() {
         display: "flex",
         alignItems: "center",
         justifyContent: "center",
+        background: "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
       }}
     >
       <Block tag="div" className="container">
@@ -21,37 +22,53 @@ export default function Home() {
             textAlign: "center",
             maxWidth: "600px",
             margin: "0 auto",
+            padding: "2rem",
+            background: "rgba(255, 255, 255, 0.95)",
+            borderRadius: "12px",
+            boxShadow: "0 8px 32px rgba(0, 0, 0, 0.1)",
           }}
         >
           <h1
             className="margin-bottom-24px"
             style={{
-              fontSize: "2.5rem",
+              fontSize: "3rem",
               fontWeight: 700,
-              background: "linear-gradient(83.21deg, #3245ff 0%, #bc52ee 100%)",
-              WebkitBackgroundClip: "text",
-              WebkitTextFillColor: "transparent",
-              backgroundClip: "text",
+              color: "#2d3748",
+              marginBottom: "1rem",
             }}
           >
-            Welcome to Webflow Cloud
+            🪑 Seating App
           </h1>
-          <Block tag="p" className="margin-bottom-24px">
-            This is a simple test using Basic components with enhanced styling.
+          <Block 
+            tag="p" 
+            className="margin-bottom-24px"
+            style={{
+              fontSize: "1.2rem",
+              color: "#4a5568",
+              marginBottom: "2rem",
+            }}
+          >
+            Welcome to your Webflow Cloud seating application! 
+            This is a basic Next.js app ready for deployment.
           </Block>
           <div style={{ marginTop: "12px" }}>
             <Link
               button={true}
               options={{
-                href: "https://developers.webflow.com/webflow-cloud/getting-started",
+                href: "#",
               }}
               className="button-primary"
               style={{
-                borderRadius: "4px",
-                background: "#146ef5",
+                borderRadius: "8px",
+                background: "#4299e1",
                 color: "#ffffff",
-                boxShadow:
-                  "0px 0.5px 1px rgba(0, 0, 0, 0.25), inset 0px 29px 23px -16px rgba(255, 255, 255, 0.04), inset 0px 0.5px 0.5px rgba(255, 255, 255, 0.2)",
+                padding: "12px 24px",
+                fontSize: "1.1rem",
+                fontWeight: "600",
+                textDecoration: "none",
+                display: "inline-block",
+                transition: "all 0.3s ease",
+                boxShadow: "0 4px 12px rgba(66, 153, 225, 0.3)",
               }}
             >
               Get Started
